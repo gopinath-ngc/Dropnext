@@ -1,4 +1,4 @@
-import type { FileMetadata, IceServerConfig, NearbyPeerInfo } from '../types/transfer';
+import type { FileMetadata, IceServerConfig, NearbyPeerInfo } from '../types/transfer.js';
 
 export type SignalingMessageType =
   | 'ping'
