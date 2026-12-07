@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dn-navy: #111a3a;
+  --dn-blue: #3978f6;
+  --dn-purple: #7050e8;
+  --dn-bg: #f5f7ff;
+  --dn-white: #ffffff;
+  --dn-ink: #17203d;
+  --dn-muted: #68728c;
+  --dn-border: #dce3f5;
+  --dn-success: #19b985;
+  --dn-warning: #f5a623;
+  --dn-error: #e45858;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--dn-bg);
+    color: var(--dn-ink);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', 'Manrope', 'Inter', sans-serif;
+    letter-spacing: -0.025em;
+    color: var(--dn-navy);
+  }
+}
+
+@layer components {
+  .dn-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .dn-editorial-card {
+    @apply rounded-2xl border border-dn-border bg-white shadow-editorial transition-shadow duration-200;
+  }
+
+  .dn-section-eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-dn-blue/20 bg-dn-blue/5 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-dn-blue;
+  }
+}

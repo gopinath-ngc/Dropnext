@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="dn-fav-grad" x1="6" y1="54" x2="58" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3978F6" />
+      <stop offset="100%" stop-color="#7050E8" />
+    </linearGradient>
+    <linearGradient id="dn-fav-wing" x1="20" y1="40" x2="56" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#275CD1" />
+      <stop offset="100%" stop-color="#583AC7" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#111A3A" />
+  <!-- Forward motion arrow tail -->
+  <path d="M10 38H24M14 45H22" stroke="#3978F6" stroke-width="3" stroke-linecap="round" opacity="0.85" />
+  <!-- Paper plane + forward arrow body -->
+  <path
+    d="M15 24.5L52 14L38.5 49L30.5 34.5L15 24.5Z"
+    fill="url(#dn-fav-grad)"
+  />
+  <!-- Inner fold / arrow shaft -->
+  <path
+    d="M52 14L30.5 34.5L38.5 49L34.5 31L52 14Z"
+    fill="url(#dn-fav-wing)"
+  />
+  <!-- Crisp forward arrow chevron highlight -->
+  <path
+    d="M41.5 17L52 14L49 24.5"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
