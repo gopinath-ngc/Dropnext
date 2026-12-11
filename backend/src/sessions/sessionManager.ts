@@ -3,7 +3,7 @@ import type {
   ConnectionMode,
   FileMetadata,
   SessionExpiryMinutes,
-} from '../../../shared/types/transfer.js';
+} from '../shared/types/transfer.js';
 import {
   constantTimeEqual,
   generatePairingCode,

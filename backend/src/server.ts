@@ -11,10 +11,21 @@ export function createDropNextServer() {
   const sessionManager = new SessionManager();
 
   app.disable('x-powered-by');
+  app.set('trust proxy', 1);
   app.use(securityHeaders);
   app.use(corsMiddleware);
   app.use(apiRateLimiter);
   app.use(express.json({ limit: '64kb' }));
+
+  app.get('/', (_req, res) => {
+    res.json({
+      status: 'ok',
+      service: 'dropnext-signaling',
+      version: '0.2.0',
+      health: '/api/health',
+      wsPath: '/ws',
+    });
+  });
 
   app.get('/api/health', (_req, res) => {
     res.json({

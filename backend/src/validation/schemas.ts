@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { sanitizeFileName, sanitizeRelativePath } from '../../../shared/validation/session.js';
+import { sanitizeFileName, sanitizeRelativePath } from '../shared/validation/session.js';
 
 export const FileMetadataSchema = z.object({
   id: z.string().min(1).max(128),

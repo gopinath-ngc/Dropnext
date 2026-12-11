@@ -1,8 +1,8 @@
 import type { Server as HttpServer, IncomingMessage } from 'node:http';
 import crypto from 'node:crypto';
 import { WebSocketServer, WebSocket } from 'ws';
-import type { SignalingMessageType } from '../../../shared/protocol/signaling.js';
-import type { NearbyPeerInfo } from '../../../shared/types/transfer.js';
+import type { SignalingMessageType } from '../shared/protocol/signaling.js';
+import type { NearbyPeerInfo } from '../shared/types/transfer.js';
 import { buildIceServersForSession } from '../config/env.js';
 import { isWebSocketOriginAllowed } from '../middleware/security.js';
 import { SessionError, SessionManager } from '../sessions/sessionManager.js';
